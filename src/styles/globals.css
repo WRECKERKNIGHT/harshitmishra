@@ -77,7 +77,6 @@ html, body {
   box-shadow: 6px 6px 0px 0px #000000;
   border-radius: 12px;
   transition: transform 0.1s ease-in-out, box-shadow 0.1s ease-in-out;
-  filter: url(#hand-drawn-sketch);
 }
 .neo-card:hover {
   transform: translate(3px, 3px);

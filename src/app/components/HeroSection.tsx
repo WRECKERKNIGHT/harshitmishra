@@ -28,7 +28,7 @@ function DataCard({ title, icon, content, className }: DataCardProps) {
             <span className="font-display text-sm font-black text-black dark:text-white leading-none">{title.toUpperCase()}</span>
           </div>
         )}
-        <p className="font-body text-[10px] font-bold text-black/60 dark:text-zinc-400 leading-tight">{content}</p>
+        <p className="font-body text-[11px] md:text-xs font-extrabold text-black dark:text-zinc-100 leading-tight">{content}</p>
       </div>
     </div>
   );
@@ -59,8 +59,11 @@ export function HeroSection() {
       {/* Main Content Flex Grid */}
       <motion.div
         style={{ y, opacity }}
-        className="relative z-10 max-w-7xl mx-auto w-full p-6 md:p-10 flex-grow flex items-center bg-white dark:bg-zinc-950 border-[5px] border-black dark:border-white rounded-3xl shadow-[10px_10px_0px_#000] dark:shadow-[10px_10px_0px_#fff] sketch-border transition-all duration-300"
+        className="relative z-10 max-w-7xl mx-auto w-full p-6 md:p-10 flex-grow flex items-center bg-white dark:bg-zinc-950 rounded-3xl shadow-[10px_10px_0px_#000] dark:shadow-[10px_10px_0px_#fff] transition-all duration-300"
       >
+        {/* Hand-sketched outer border layer */}
+        <div className="absolute inset-0 border-[5px] border-black dark:border-white rounded-3xl pointer-events-none z-0 sketch-border" />
+
         {/* Responsive row alignment - stacked on mobile, row on large screens */}
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-8 w-full">
           
@@ -114,7 +117,7 @@ export function HeroSection() {
               transition={{ delay: 0.5 }}
               className="bg-[#FFFDEC] dark:bg-zinc-900 border-[3px] border-black dark:border-white p-4.5 shadow-[5px_5px_0px_rgba(0,0,0,1)] dark:shadow-[5px_5px_0px_#fff] max-w-md rotate-[0.5deg] mb-6 transition-all duration-300 mx-auto lg:mx-0"
             >
-              <p className="font-body text-[11px] md:text-xs font-bold text-black dark:text-zinc-200 leading-relaxed">
+              <p className="font-body text-xs md:text-sm font-extrabold text-black dark:text-white leading-relaxed">
                 "17-year-old builder from Darbhanga. I design and ship intelligent systems — from AI integrations to full-stack platforms — that actually work in production."
               </p>
             </motion.div>
@@ -169,7 +172,7 @@ export function HeroSection() {
               <DataCard 
                 title="AI"
                 icon={<Brain size={14} className="stroke-[2.5px]" />}
-                content="17-yea-old builder from AI stems and intelligent systems to from AI."
+                content="Crafting intelligent LLM integrations, custom search agents, and semantic RAG systems."
                 className="absolute top-[-5%] left-[-10%] w-[44%] z-20 rotate-[-3deg] hidden md:flex"
               />
 
@@ -177,21 +180,22 @@ export function HeroSection() {
               <DataCard 
                 title="Systems"
                 icon={<Settings size={14} className="stroke-[2.5px]" />}
-                content="AI stode cutback systems and intelligent systems to full-stack platforms."
+                content="Engineering robust backend pipelines, database systems, and production apps."
                 className="absolute top-[-5%] right-[-10%] w-[44%] z-20 rotate-[3deg] hidden md:flex"
               />
 
               {/* Data Card 3: Bottom-Left */}
               <DataCard 
-                content="AI basie conroputational > Air-intergracy"
+                content="Building low-latency real-time database links and automation protocols."
                 className="absolute bottom-[5%] left-[-8%] w-[44%] z-20 rotate-[2deg] hidden md:flex"
               />
 
               {/* Data Card 4: Bottom-Right */}
               <DataCard 
-                content="17-year-old intelligent systema — from AI/stack systems."
+                content="Responsive and highly interactive neubrutalist interfaces built for scale."
                 className="absolute bottom-[5%] right-[-8%] w-[44%] z-20 rotate-[-2deg] hidden md:flex"
               />
+
 
             </motion.div>
           </div>
