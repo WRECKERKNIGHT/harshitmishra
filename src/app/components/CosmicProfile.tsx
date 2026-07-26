@@ -64,7 +64,7 @@ export function CosmicProfile() {
               <div className="lg:col-span-5 flex flex-col justify-between">
                 
                 {/* Yellow Pop-Art Frame wrapping Halftone Portrait */}
-                <div className="bg-[#FFE600] border-[4px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] relative group outline outline-[4px] outline-[#FF007F] -outline-offset-[1px]">
+                <div className="bg-[#FFE600] border-[4px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] relative group outline outline-[4px] outline-[#FF007F] -outline-offset-[1px] sketch-border">
                   
                   {/* Level Tag Overlay */}
                   <div className="absolute top-2 right-2 bg-white text-black font-accent text-[9px] font-black uppercase tracking-widest px-2.5 py-0.5 border-2 border-black rounded shadow-[2.5px_2.5px_0px_#000] rotate-[3deg] z-25 flex items-center gap-1.5">
@@ -81,7 +81,7 @@ export function CosmicProfile() {
                 </div>
 
                 {/* Banner bottom tag */}
-                <div className="bg-white border-[4px] border-black p-4 mt-6 rounded-xl shadow-[5px_5px_0px_#000] relative">
+                <div className="bg-white border-[4px] border-black p-4 mt-6 rounded-xl shadow-[5px_5px_0px_#000] relative sketch-border">
                   {/* Boom burst badge */}
                   <div className="absolute -top-6 -right-4 bg-[#FF007F] text-white font-display text-sm font-black uppercase tracking-wider px-3.5 py-1 border-[3px] border-black rounded-lg shadow-[2.5px_2.5px_0px_#000] rotate-[8deg] z-20 animate-bounce">
                     BOOM!
@@ -103,7 +103,7 @@ export function CosmicProfile() {
                 {/* Top Speech Bubbles Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {/* Yellow Bubble */}
-                  <div className="bg-[#FFE600] text-black border-[3.5px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] font-body text-xs font-black leading-relaxed relative rotate-[-0.5deg]">
+                  <div className="bg-[#FFE600] text-black border-[3.5px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] font-body text-xs font-black leading-relaxed relative rotate-[-0.5deg] sketch-border">
                     <div className="absolute -top-3 left-4 bg-black text-[#FFE600] font-accent text-[7.5px] font-bold uppercase tracking-wider px-1.5 py-0.2 border border-black rounded">
                       Made by...
                     </div>
@@ -112,7 +112,7 @@ export function CosmicProfile() {
                   </div>
 
                   {/* Pink Bubble */}
-                  <div className="bg-[#FF007F] text-white border-[3.5px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] font-body text-xs font-black leading-relaxed relative rotate-[0.5deg]">
+                  <div className="bg-[#FF007F] text-white border-[3.5px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] font-body text-xs font-black leading-relaxed relative rotate-[0.5deg] sketch-border">
                     <div className="absolute -top-3 left-4 bg-black text-[#FF007F] font-accent text-[7.5px] font-bold uppercase tracking-wider px-1.5 py-0.2 border border-black rounded">
                       Final Form...
                     </div>
@@ -122,7 +122,7 @@ export function CosmicProfile() {
                 </div>
 
                 {/* 3D Hologram viewport panel (wormhole visualization in center) */}
-                <div className="bg-gradient-to-b from-[#132a4e] to-[#0d1c35] border-[3.5px] border-black rounded-2xl p-5 shadow-[4px_4px_0px_#000] relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6 min-h-[190px]">
+                <div className="bg-gradient-to-b from-[#132a4e] to-[#0d1c35] border-[3.5px] border-black rounded-2xl p-5 shadow-[4px_4px_0px_#000] relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6 min-h-[190px] sketch-border">
                   
                   {/* Orbit hologram background system */}
                   <div className="w-36 h-36 border border-[#00E5FF]/20 rounded-full flex items-center justify-center relative shrink-0">
