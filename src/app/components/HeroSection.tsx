@@ -76,7 +76,7 @@ export function HeroSection() {
                 initial={{ opacity: 0, scale: 0.8, rotate: -4 }}
                 animate={{ opacity: 1, scale: 1, rotate: -4 }}
                 transition={{ type: "spring", stiffness: 350, damping: 14, delay: 0.15 }}
-                className="bg-[#ff1694] border-[4px] border-black px-6 py-1.5 shadow-[6px_6px_0px_rgba(0,0,0,1)] rotate-[-4deg]"
+                className="bg-[#ff1694] border-[4px] border-black px-6 py-1.5 shadow-[6px_6px_0px_rgba(0,0,0,1)] rotate-[-4deg] sketch-border"
               >
                 <h1 className="font-display text-[clamp(2.8rem,7.5vw,6.5rem)] text-white leading-none uppercase tracking-wide select-none">
                   HARSHIT
@@ -90,13 +90,14 @@ export function HeroSection() {
                 initial={{ opacity: 0, scale: 0.8, rotate: 2 }}
                 animate={{ opacity: 1, scale: 1, rotate: 2 }}
                 transition={{ type: "spring", stiffness: 350, damping: 14, delay: 0.25 }}
-                className="bg-[#FFDE47] border-[4px] border-black px-6 py-1.5 shadow-[6px_6px_0px_rgba(0,0,0,1)] rotate-[2deg]"
+                className="bg-[#FFDE47] border-[4px] border-black px-6 py-1.5 shadow-[6px_6px_0px_rgba(0,0,0,1)] rotate-[2deg] sketch-border"
               >
                 <h1 className="font-display text-[clamp(2.8rem,7.5vw,6.5rem)] text-black leading-none uppercase tracking-wide select-none">
                   MISHRA<span className="text-[#ff1694]">!</span>
                 </h1>
               </motion.div>
             </div>
+
 
             {/* Cartoon Speech Bubble containing Roles */}
             <motion.div

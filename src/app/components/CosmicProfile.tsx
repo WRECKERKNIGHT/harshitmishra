@@ -26,7 +26,7 @@ export function CosmicProfile() {
           
           <h2 className="font-display text-[clamp(2.2rem,6vw,4.8rem)] font-black leading-[0.9] text-black dark:text-white">
             COSMIC BUILDER<br />
-            <span className="bg-[#FF007F] text-white px-4 py-1.5 rotate-[-1.5deg] inline-block border-[3.5px] border-black dark:border-white shadow-[4px_4px_0px_#000] dark:shadow-[4px_4px_0px_#fff] mt-2">
+            <span className="bg-[#FF007F] text-white px-4 py-1.5 rotate-[-1.5deg] inline-block border-[3.5px] border-black dark:border-white shadow-[4px_4px_0px_#000] dark:shadow-[4px_4px_0px_#fff] mt-2 sketch-border">
               PROFILE BOARD
             </span>
           </h2>
