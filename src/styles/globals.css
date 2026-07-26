@@ -460,3 +460,8 @@ html, body {
 .animate-node-pulse {
   animation: node-pulse-beam 1.6s ease-in-out infinite;
 }
+
+/* Hand-Drawn Sketch displacement utility */
+.sketch-border {
+  filter: url(#hand-drawn-sketch);
+}

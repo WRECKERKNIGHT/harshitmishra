@@ -69,6 +69,16 @@ export default function App() {
           <ContactSection />
         </motion.div>
       )}
+
+      {/* Hidden SVG for hand-drawn sketch borders filter displacement */}
+      <svg className="absolute w-0 h-0 pointer-events-none" style={{ visibility: "hidden" }}>
+        <defs>
+          <filter id="hand-drawn-sketch">
+            <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G" />
+          </filter>
+        </defs>
+      </svg>
     </div>
   );
 }

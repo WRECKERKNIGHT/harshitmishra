@@ -43,7 +43,7 @@ export function CosmicProfile() {
           <div className="absolute -inset-1.5 rounded-[32px] bg-gradient-to-r from-[#FF007F] via-[#00E5FF] to-[#FFE600] opacity-25 blur-xl group-hover:opacity-45 transition duration-1000 animate-pulse pointer-events-none" />
 
           <TiltCard 
-            className="w-full max-w-5xl bg-[#1A365D] border-[5px] border-black p-4 md:p-8 rounded-3xl shadow-[10px_10px_0px_#000] hover:shadow-[14px_14px_0px_#000] transition-all duration-300 relative text-white text-left"
+            className="w-full max-w-5xl bg-[#1A365D] border-[5px] border-black p-4 md:p-8 rounded-3xl shadow-[10px_10px_0px_#000] hover:shadow-[14px_14px_0px_#000] transition-all duration-300 relative text-white text-left sketch-border"
             max={8}
             perspective={1400}
           >
