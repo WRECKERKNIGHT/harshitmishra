@@ -3,6 +3,7 @@ import { motion, useScroll, useSpring } from "motion/react";
 import { LoadingScreen } from "./components/LoadingScreen";
 import { Navbar } from "./components/Navbar";
 import { HeroSection } from "./components/HeroSection";
+import { CosmicProfile } from "./components/CosmicProfile";
 import { ServicesSection } from "./components/ServicesSection";
 import { PreviewGenerator } from "./components/PreviewGenerator";
 import { ExperienceSection } from "./components/ExperienceSection";
@@ -60,6 +61,7 @@ export default function App() {
           <ScrollProgress />
           <Navbar theme={theme} toggleTheme={toggleTheme} />
           <HeroSection />
+          <CosmicProfile />
           <ServicesSection />
           <PreviewGenerator />
           <ExperienceSection />
