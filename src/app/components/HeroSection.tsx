@@ -52,14 +52,14 @@ export function HeroSection() {
   const go = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
 
   return (
-    <section id="hero" ref={ref} className="relative min-h-screen flex flex-col justify-between overflow-hidden pt-20">
+    <section id="hero" ref={ref} className="relative min-h-screen flex flex-col justify-between overflow-hidden pt-28 pb-12 px-6 md:px-12">
       {/* 2D comic floating elements layer */}
       <DotShader />
 
       {/* Main Content Flex Grid */}
       <motion.div
         style={{ y, opacity }}
-        className="relative z-10 max-w-7xl mx-auto w-full px-6 md:px-12 pt-6 lg:pt-10 pb-8 flex-grow flex items-center"
+        className="relative z-10 max-w-7xl mx-auto w-full p-6 md:p-10 flex-grow flex items-center bg-white dark:bg-zinc-950 border-[5px] border-black dark:border-white rounded-3xl shadow-[10px_10px_0px_#000] dark:shadow-[10px_10px_0px_#fff] sketch-border transition-all duration-300"
       >
         {/* Responsive row alignment - stacked on mobile, row on large screens */}
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-8 w-full">
