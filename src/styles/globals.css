@@ -14,6 +14,13 @@
   --font-body: 'Lexend', sans-serif;
   --font-pencil: 'Architects Daughter', cursive;
   --font-marker: 'Permanent Marker', cursive;
+  
+  --pop-yellow: #FFE600;
+  --pop-pink: #FF007F;
+  --pop-cyan: #00E5FF;
+  --pop-blue: #1A365D;
+  --pop-bg: #EAE8DC;
+  --border-black: #000000;
 }
 
 /* ─── BASE ─────────────────────────────────── */
