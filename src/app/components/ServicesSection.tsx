@@ -415,11 +415,12 @@ export function ServicesSection() {
                       y2={y2}
                       strokeWidth="2.5"
                       strokeDasharray="6,6"
-                      className="transition-all duration-200 opacity-40 stroke-black dark:stroke-white"
+                      className="opacity-40 stroke-black dark:stroke-white"
                     />
                   );
                 })}
               </svg>
+
 
               {/* Enlarged Central Core Sun (Concentric mockup circles) */}
               <div 
@@ -462,7 +463,7 @@ export function ServicesSection() {
                 return (
                   <div
                     key={i}
-                    className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 transition-all duration-200"
+                    className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2"
                     style={{
                       transform: `translate(-50%, -50%) rotate(${currentAngle}deg) translate(${layout.radius}px) rotate(${-currentAngle}deg)`,
                       zIndex: isActive ? 30 : 10,

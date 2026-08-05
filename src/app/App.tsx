@@ -10,6 +10,8 @@ import { ExperienceSection } from "./components/ExperienceSection";
 import { TheArsenal } from "./components/TheArsenal";
 import { ContactSection } from "./components/ContactSection";
 
+import { CustomCursor } from "./components/CustomCursor";
+
 function ScrollProgress() {
   const { scrollYProgress } = useScroll();
   const scaleX = useSpring(scrollYProgress, { stiffness: 180, damping: 28 });
@@ -49,6 +51,8 @@ export default function App() {
 
       {/* Comic Halftone background */}
       <div className="global-bg" />
+
+      <CustomCursor />
 
       {!loaded && <LoadingScreen onDone={() => setLoaded(true)} />}
 

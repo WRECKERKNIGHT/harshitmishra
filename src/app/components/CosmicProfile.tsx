@@ -68,7 +68,7 @@ export function CosmicProfile() {
                 {/* Yellow Pop-Art Frame wrapping Halftone Portrait */}
                 <motion.div 
                   whileHover={{ scale: 1.025, rotate: -1.5 }}
-                  className="bg-[#FFE600] border-[4px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] relative group outline outline-[4px] outline-[#FF007F] -outline-offset-[1px] cursor-none"
+                  className="bg-[#FFE600] border-[4px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] relative group outline outline-[4px] outline-[#FF007F] -outline-offset-[1px]"
                 >
                   
                   {/* Level Tag Overlay */}
@@ -180,7 +180,7 @@ export function CosmicProfile() {
                 <div className="grid grid-cols-3 gap-3">
                   <motion.div 
                     whileHover={{ y: -4, scale: 1.03 }}
-                    className="bg-black/35 border-2 border-black rounded-lg p-2.5 flex items-center gap-2 shadow-[2px_2px_0px_#000] cursor-none"
+                    className="bg-black/35 border-2 border-black rounded-lg p-2.5 flex items-center gap-2 shadow-[2px_2px_0px_#000]"
                   >
                     <Satellite size={14} className="text-[#00E5FF]" />
                     <div className="min-w-0">
@@ -191,7 +191,7 @@ export function CosmicProfile() {
 
                   <motion.div 
                     whileHover={{ y: -4, scale: 1.03 }}
-                    className="bg-black/35 border-2 border-black rounded-lg p-2.5 flex items-center gap-2 shadow-[2px_2px_0px_#000] cursor-none"
+                    className="bg-black/35 border-2 border-black rounded-lg p-2.5 flex items-center gap-2 shadow-[2px_2px_0px_#000]"
                   >
                     <Radio size={14} className="text-[#FF007F]" />
                     <div className="min-w-0">
@@ -202,7 +202,7 @@ export function CosmicProfile() {
 
                   <motion.div 
                     whileHover={{ y: -4, scale: 1.03 }}
-                    className="bg-black/35 border-2 border-black rounded-lg p-2.5 flex items-center gap-2 shadow-[2px_2px_0px_#000] cursor-none"
+                    className="bg-black/35 border-2 border-black rounded-lg p-2.5 flex items-center gap-2 shadow-[2px_2px_0px_#000]"
                   >
                     <Compass size={14} className="text-[#FFE600]" />
                     <div className="min-w-0">
@@ -211,6 +211,7 @@ export function CosmicProfile() {
                     </div>
                   </motion.div>
                 </div>
+
 
               </div>
 
