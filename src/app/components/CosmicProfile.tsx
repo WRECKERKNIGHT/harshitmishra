@@ -66,7 +66,10 @@ export function CosmicProfile() {
               <div className="lg:col-span-5 flex flex-col justify-between">
                 
                 {/* Yellow Pop-Art Frame wrapping Halftone Portrait */}
-                <div className="bg-[#FFE600] border-[4px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] relative group outline outline-[4px] outline-[#FF007F] -outline-offset-[1px]">
+                <motion.div 
+                  whileHover={{ scale: 1.025, rotate: -1.5 }}
+                  className="bg-[#FFE600] border-[4px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] relative group outline outline-[4px] outline-[#FF007F] -outline-offset-[1px] cursor-none"
+                >
                   
                   {/* Level Tag Overlay */}
                   <div className="absolute top-2 right-2 bg-white text-black font-accent text-[9px] font-black uppercase tracking-widest px-2.5 py-0.5 border-2 border-black rounded shadow-[2.5px_2.5px_0px_#000] rotate-[3deg] z-25 flex items-center gap-1.5">
@@ -80,7 +83,7 @@ export function CosmicProfile() {
                       className="w-full h-full object-cover filter contrast-[1.08]"
                     />
                   </div>
-                </div>
+                </motion.div>
 
                 {/* Banner bottom tag */}
                 <div className="bg-white border-[4px] border-black p-4 mt-6 rounded-xl shadow-[5px_5px_0px_#000] relative">
@@ -105,22 +108,28 @@ export function CosmicProfile() {
                 {/* Top Speech Bubbles Grid */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   {/* Yellow Bubble */}
-                  <div className="bg-[#FFE600] text-black border-[3.5px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] font-body text-xs font-black leading-relaxed relative rotate-[-0.5deg]">
+                  <motion.div 
+                    whileHover={{ scale: 1.03, rotate: -1 }}
+                    className="bg-[#FFE600] text-black border-[3.5px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] font-body text-xs font-black leading-relaxed relative rotate-[-0.5deg]"
+                  >
                     <div className="absolute -top-3 left-4 bg-black text-[#FFE600] font-accent text-[7.5px] font-bold uppercase tracking-wider px-1.5 py-0.2 border border-black rounded">
                       Made by...
                     </div>
                     <span className="text-[#FF007F] font-display text-lg tracking-wide block uppercase leading-none mb-1">CRAFTING</span>
                     INTERSTELLAR VISIONS FOR SYSTEM-WIDE DIGITAL INNOVATION.
-                  </div>
+                  </motion.div>
 
                   {/* Pink Bubble */}
-                  <div className="bg-[#FF007F] text-white border-[3.5px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] font-body text-xs font-black leading-relaxed relative rotate-[0.5deg]">
+                  <motion.div 
+                    whileHover={{ scale: 1.03, rotate: 1 }}
+                    className="bg-[#FF007F] text-white border-[3.5px] border-black p-4 rounded-xl shadow-[4px_4px_0px_#000] font-body text-xs font-black leading-relaxed relative rotate-[0.5deg]"
+                  >
                     <div className="absolute -top-3 left-4 bg-black text-[#FF007F] font-accent text-[7.5px] font-bold uppercase tracking-wider px-1.5 py-0.2 border border-black rounded">
                       Final Form...
                     </div>
                     <span className="text-[#FFE600] font-display text-lg tracking-wide block uppercase leading-none mb-1">TECH VISIONARY</span>
                     EXPLORING THE COGNITIVE SPACE BETWEEN INTERFACE DESIGN &amp; NEURAL MACHINE LOGIC.
-                  </div>
+                  </motion.div>
                 </div>
 
                 {/* 3D Hologram viewport panel (wormhole visualization in center) */}
@@ -169,29 +178,38 @@ export function CosmicProfile() {
 
                 {/* Bottom interactive tech widgets list */}
                 <div className="grid grid-cols-3 gap-3">
-                  <div className="bg-black/35 border-2 border-black rounded-lg p-2.5 flex items-center gap-2 shadow-[2px_2px_0px_#000]">
+                  <motion.div 
+                    whileHover={{ y: -4, scale: 1.03 }}
+                    className="bg-black/35 border-2 border-black rounded-lg p-2.5 flex items-center gap-2 shadow-[2px_2px_0px_#000] cursor-none"
+                  >
                     <Satellite size={14} className="text-[#00E5FF]" />
                     <div className="min-w-0">
                       <span className="font-accent text-[7.5px] text-zinc-500 block leading-none font-bold">ORBIT</span>
                       <span className="font-display text-xs text-white uppercase truncate block">EST. SAT_LINK</span>
                     </div>
-                  </div>
+                  </motion.div>
 
-                  <div className="bg-black/35 border-2 border-black rounded-lg p-2.5 flex items-center gap-2 shadow-[2px_2px_0px_#000]">
+                  <motion.div 
+                    whileHover={{ y: -4, scale: 1.03 }}
+                    className="bg-black/35 border-2 border-black rounded-lg p-2.5 flex items-center gap-2 shadow-[2px_2px_0px_#000] cursor-none"
+                  >
                     <Radio size={14} className="text-[#FF007F]" />
                     <div className="min-w-0">
                       <span className="font-accent text-[7.5px] text-zinc-500 block leading-none font-bold">RADAR</span>
                       <span className="font-display text-xs text-white uppercase truncate block">17 YR SYSTEM</span>
                     </div>
-                  </div>
+                  </motion.div>
 
-                  <div className="bg-black/35 border-2 border-black rounded-lg p-2.5 flex items-center gap-2 shadow-[2px_2px_0px_#000]">
+                  <motion.div 
+                    whileHover={{ y: -4, scale: 1.03 }}
+                    className="bg-black/35 border-2 border-black rounded-lg p-2.5 flex items-center gap-2 shadow-[2px_2px_0px_#000] cursor-none"
+                  >
                     <Compass size={14} className="text-[#FFE600]" />
                     <div className="min-w-0">
                       <span className="font-accent text-[7.5px] text-zinc-500 block leading-none font-bold">ACCURACY</span>
                       <span className="font-display text-xs text-white uppercase truncate block">TARGET VECTOR</span>
                     </div>
-                  </div>
+                  </motion.div>
                 </div>
 
               </div>
