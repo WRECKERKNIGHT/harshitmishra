@@ -1,0 +1,584 @@
+.intro-hero {
+  --intro-paper: var(--void, #fffdec);
+  --intro-ink: var(--ink, #050505);
+  --intro-pink: var(--pink, #ff1694);
+  --intro-yellow: var(--yellow, #ffde47);
+  --intro-blue: var(--indigo, #38b6ff);
+  --intro-line: rgba(5, 5, 5, 0.12);
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 100svh;
+  padding: 116px clamp(22px, 5.5vw, 86px) 86px;
+  overflow: hidden;
+  background: var(--intro-paper);
+  color: var(--intro-ink);
+  border-bottom: 4px solid var(--intro-ink);
+  transform-style: preserve-3d;
+}
+
+.dark .intro-hero {
+  --intro-paper: #09090b;
+  --intro-ink: #f4f1e8;
+  --intro-line: rgba(255, 255, 255, 0.16);
+}
+
+.intro-hero::before {
+  content: "";
+  position: absolute;
+  inset: 20px;
+  z-index: -1;
+  border: 3px solid var(--intro-ink);
+  border-radius: 30px;
+  box-shadow: 10px 10px 0 var(--intro-ink);
+  pointer-events: none;
+}
+
+.intro-ink {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.dark .intro-ink {
+  filter: invert(1);
+  opacity: 0.45;
+}
+
+.intro-frame {
+  position: absolute;
+  inset: 34px;
+  border: 2px dashed var(--intro-line);
+  border-radius: 20px;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.intro-copy {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 660px);
+}
+
+.intro-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 24px;
+  padding: 6px 12px;
+  border: 2.5px solid var(--intro-ink);
+  border-radius: 7px;
+  background: var(--intro-ink);
+  color: var(--intro-paper);
+  box-shadow: 4px 4px 0 var(--intro-pink);
+  font-family: var(--font-accent, "Architects Daughter", cursive);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  transform: rotate(-1.5deg);
+}
+
+.intro-status {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--intro-yellow);
+  border: 1.5px solid var(--intro-paper);
+  animation: intro-blink 1.4s steps(2, end) infinite;
+}
+
+.intro-title {
+  margin: 0;
+  font-family: var(--font-display, "Bangers", cursive);
+  font-weight: 400;
+  line-height: 0.86;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.intro-line {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: clamp(4rem, 11vw, 9.5rem);
+}
+
+.intro-letter {
+  display: inline-block;
+  color: var(--intro-ink);
+  -webkit-text-stroke: 2.5px var(--intro-ink);
+  text-shadow: 6px 6px 0 var(--intro-blue);
+  cursor: crosshair;
+  will-change: transform, opacity;
+}
+
+.intro-line--0 .intro-letter {
+  color: var(--intro-pink);
+}
+
+.intro-line--1 .intro-letter {
+  color: var(--intro-yellow);
+  text-shadow: 6px 6px 0 var(--intro-pink);
+}
+
+.dark .intro-letter {
+  -webkit-text-stroke-color: var(--intro-ink);
+  text-shadow: 6px 6px 0 var(--intro-blue);
+}
+
+.intro-role {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 28px 0 18px;
+  padding: 9px 13px;
+  border: 3px solid var(--intro-ink);
+  border-radius: 10px;
+  background: var(--intro-paper);
+  box-shadow: 5px 5px 0 var(--intro-ink);
+  transform: rotate(0.7deg);
+}
+
+.intro-role-label {
+  font-family: var(--font-accent, "Architects Daughter", cursive);
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  color: var(--intro-pink);
+}
+
+.intro-role-text {
+  min-width: 190px;
+  font-family: var(--font-body, "Lexend", sans-serif);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+}
+
+.intro-blurb {
+  max-width: 560px;
+  margin: 0 0 28px;
+  font-family: var(--font-body, "Lexend", sans-serif);
+  font-size: clamp(14px, 1.5vw, 17px);
+  font-weight: 600;
+  line-height: 1.65;
+}
+
+.intro-blurb strong {
+  background: var(--intro-yellow);
+  color: #050505;
+  padding: 0 5px;
+  border-radius: 3px;
+  font-weight: 900;
+}
+
+.intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.intro-hero .clay-btn {
+  border: 3px solid var(--intro-ink);
+  box-shadow: 5px 5px 0 var(--intro-ink);
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.intro-hero .clay-btn:hover {
+  transform: translate(3px, 3px);
+  box-shadow: 2px 2px 0 var(--intro-ink);
+}
+
+.intro-hero .clay-btn-secondary {
+  background: var(--intro-paper);
+  color: var(--intro-ink);
+}
+
+.intro-arrow {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 18px;
+  line-height: 0;
+  transition: transform 0.2s ease;
+}
+
+.clay-btn:hover .intro-arrow {
+  transform: translate(3px, -3px);
+}
+
+.intro-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 26px;
+  font-family: var(--font-accent, "Architects Daughter", cursive);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.intro-stats span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.intro-stats i {
+  width: 8px;
+  height: 8px;
+  border: 2px solid var(--intro-ink);
+  background: var(--intro-blue);
+  transform: rotate(45deg);
+}
+
+.intro-art {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  right: clamp(20px, 7vw, 120px);
+  width: min(37vw, 480px);
+  aspect-ratio: 1;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.intro-burst {
+  position: absolute;
+  inset: 3%;
+  width: 94%;
+  height: 94%;
+  fill: var(--intro-yellow);
+  stroke: var(--intro-ink);
+  stroke-width: 4px;
+  animation: intro-spin 50s linear infinite;
+}
+
+.intro-ring {
+  position: absolute;
+  inset: 18%;
+  border: 3px dashed var(--intro-ink);
+  border-radius: 50%;
+  animation: intro-spin 24s linear infinite;
+}
+
+.intro-ring--two {
+  inset: 29%;
+  border-style: solid;
+  border-color: var(--intro-pink);
+  animation-direction: reverse;
+  animation-duration: 17s;
+}
+
+.intro-core {
+  position: absolute;
+  inset: 36%;
+  display: grid;
+  place-items: center;
+  border: 4px solid var(--intro-ink);
+  border-radius: 28%;
+  background: var(--intro-pink);
+  box-shadow: 9px 9px 0 var(--intro-ink);
+  transform: rotate(-8deg);
+  animation: intro-core-float 4.6s ease-in-out infinite;
+}
+
+.intro-core span {
+  font-family: var(--font-display, "Bangers", cursive);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  color: #fff;
+  -webkit-text-stroke: 1.5px var(--intro-ink);
+}
+
+.intro-scan {
+  position: absolute;
+  inset: 12%;
+  border-radius: 50%;
+  background: linear-gradient(to bottom, transparent 47%, color-mix(in srgb, var(--intro-blue), transparent 55%) 50%, transparent 53%);
+  animation: intro-scan-move 4.5s linear infinite;
+}
+
+.intro-orbit {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  margin: -8px;
+  border: 3px solid var(--intro-ink);
+  border-radius: 50%;
+  background: var(--intro-blue);
+}
+
+.intro-orbit--a { animation: intro-orbit-x 8s linear infinite; }
+.intro-orbit--b { background: var(--intro-yellow); animation: intro-orbit-x 11s linear infinite reverse; }
+.intro-orbit--c { background: var(--intro-pink); animation: intro-orbit-y 14s linear infinite; }
+
+.intro-sticker {
+  position: absolute;
+  padding: 8px 11px;
+  border: 3px solid var(--intro-ink);
+  border-radius: 8px;
+  background: var(--intro-paper);
+  box-shadow: 4px 4px 0 var(--intro-ink);
+  font-family: var(--font-accent, "Architects Daughter", cursive);
+  font-size: 11px;
+  font-weight: 900;
+  line-height: 1.15;
+  text-align: center;
+  animation: intro-bob 5s ease-in-out infinite;
+}
+
+.intro-sticker b {
+  font-family: var(--font-display, "Bangers", cursive);
+  font-size: 16px;
+  color: var(--intro-pink);
+}
+
+.intro-sticker--a {
+  top: 7%;
+  left: -4%;
+  background: var(--intro-yellow);
+  transform: rotate(-11deg);
+}
+
+.intro-sticker--b {
+  right: -3%;
+  top: 44%;
+  background: var(--intro-blue);
+  transform: rotate(9deg);
+  animation-delay: -1.4s;
+}
+
+.intro-sticker--c {
+  bottom: 4%;
+  left: 16%;
+  background: var(--intro-pink);
+  color: #fff;
+  transform: rotate(-4deg);
+  animation-delay: -2.6s;
+}
+
+.intro-scribble {
+  position: absolute;
+  right: -8%;
+  bottom: -2%;
+  width: 130px;
+  color: var(--intro-ink);
+  transform: rotate(-8deg);
+}
+
+.intro-feed {
+  position: absolute;
+  left: 50%;
+  bottom: -6%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 5px 10px;
+  border: 2px solid var(--intro-ink);
+  border-radius: 5px;
+  background: var(--intro-paper);
+  font-family: var(--font-accent, "Architects Daughter", cursive);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+}
+
+.intro-scroll {
+  position: absolute;
+  z-index: 2;
+  bottom: 24px;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transform: translateX(-50%);
+  font-family: var(--font-accent, "Architects Daughter", cursive);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  white-space: nowrap;
+}
+
+.intro-scroll span:last-child {
+  display: inline-block;
+  font-size: 19px;
+  animation: intro-bob 1.8s ease-in-out infinite;
+}
+
+.intro-ticker {
+  position: relative;
+  z-index: 3;
+  overflow: hidden;
+  padding: 10px 0;
+  border-bottom: 4px solid var(--ink, #050505);
+  background: var(--ink, #050505);
+  color: var(--void, #fffdec);
+  font-family: var(--font-display, "Bangers", cursive);
+  font-size: 18px;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+}
+
+.dark .intro-ticker {
+  border-color: #f4f1e8;
+  background: #f4f1e8;
+  color: #09090b;
+}
+
+.intro-ticker-track {
+  display: flex;
+  width: max-content;
+  animation: intro-marquee 32s linear infinite;
+}
+
+.intro-ticker-track span {
+  padding-right: 42px;
+}
+
+.intro-ticker-track b {
+  color: var(--pink, #ff1694);
+}
+
+@keyframes intro-blink {
+  50% { opacity: 0.2; }
+}
+
+@keyframes intro-spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes intro-core-float {
+  0%, 100% { transform: rotate(-8deg) translateY(0); }
+  50% { transform: rotate(-4deg) translateY(-10px); }
+}
+
+@keyframes intro-scan-move {
+  from { transform: translateY(-90%); }
+  to { transform: translateY(90%); }
+}
+
+@keyframes intro-orbit-x {
+  from { transform: translate(calc(34vw * -0.42), 0) scale(1); }
+  50% { transform: translate(0, 34%) scale(1.35); }
+  to { transform: translate(calc(34vw * 0.42), 0) scale(1); }
+}
+
+@keyframes intro-orbit-y {
+  from { transform: translate(0, calc(34vw * -0.42)) scale(0.8); }
+  50% { transform: translate(-32%, 0) scale(1.3); }
+  to { transform: translate(0, calc(34vw * 0.42)) scale(0.8); }
+}
+
+@keyframes intro-bob {
+  0%, 100% { transform: translateY(0) rotate(-4deg); }
+  50% { transform: translateY(-8px) rotate(-1deg); }
+}
+
+@keyframes intro-marquee {
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 900px) {
+  .intro-art {
+    right: -90px;
+    width: 390px;
+    opacity: 0.32;
+  }
+
+  .intro-copy {
+    width: 100%;
+  }
+
+  .intro-line {
+    font-size: clamp(3.5rem, 13vw, 7rem);
+  }
+}
+
+@media (max-width: 660px) {
+  .intro-hero {
+    padding: 100px 20px 76px;
+    align-items: flex-start;
+  }
+
+  .intro-hero::before {
+    inset: 12px;
+    border-radius: 20px;
+  }
+
+  .intro-frame {
+    inset: 22px;
+  }
+
+  .intro-eyebrow {
+    margin-bottom: 18px;
+    font-size: 9px;
+  }
+
+  .intro-line {
+    font-size: clamp(3.1rem, 16vw, 5.4rem);
+  }
+
+  .intro-letter {
+    -webkit-text-stroke-width: 2px;
+    text-shadow: 4px 4px 0 var(--intro-blue);
+  }
+
+  .intro-role {
+    margin: 22px 0 14px;
+  }
+
+  .intro-role-text {
+    min-width: 150px;
+    font-size: 11px;
+  }
+
+  .intro-blurb {
+    font-size: 13px;
+    margin-bottom: 22px;
+  }
+
+  .intro-actions .clay-btn {
+    font-size: 11px;
+  }
+
+  .intro-stats {
+    font-size: 9px;
+  }
+
+  .intro-art {
+    top: 62%;
+    right: -140px;
+    width: 360px;
+    opacity: 0.18;
+  }
+
+  .intro-scroll {
+    bottom: 14px;
+    font-size: 8px;
+  }
+
+  .intro-ticker {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-hero *,
+  .intro-hero *::before,
+  .intro-hero *::after,
+  .intro-ticker-track {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .intro-letter {
+    transform: none !important;
+    opacity: 1 !important;
+  }
+}

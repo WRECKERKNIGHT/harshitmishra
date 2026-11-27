@@ -10,6 +10,7 @@ import { ExperienceSection } from "./components/ExperienceSection";
 import { TheArsenal } from "./components/TheArsenal";
 import { ContactSection } from "./components/ContactSection";
 
+import { IntroHero } from "./components/IntroHero";
 import { CustomCursor } from "./components/CustomCursor";
 
 function ScrollProgress() {
@@ -64,6 +65,7 @@ export default function App() {
         >
           <ScrollProgress />
           <Navbar theme={theme} toggleTheme={toggleTheme} />
+          <IntroHero />
           <HeroSection />
           <CosmicProfile />
           <ServicesSection />
