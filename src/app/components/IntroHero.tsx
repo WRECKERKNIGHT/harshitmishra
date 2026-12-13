@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { motion, useMotionValue, useReducedMotion, useSpring, useTransform, type MotionValue } from "motion/react";
+import { motion, useMotionValue, useReducedMotion, useSpring } from "motion/react";
+import { Monkey3D } from "./Monkey3D";
 
 const WORDS = ["HARSHIT", "MISHRA!"];
 const ROLES = ["AI SYSTEMS BUILDER", "FULL-STACK DEV", "AUTOMATION ENGINEER", "PRODUCT DESIGNER"];
@@ -126,31 +127,6 @@ function ScrambleLetter({ char, index }: { char: string; index: number }) {
   );
 }
 
-function IntroFace({ turnX, turnY, lookX, lookY }: {
-  turnX: MotionValue<number>;
-  turnY: MotionValue<number>;
-  lookX: MotionValue<number>;
-  lookY: MotionValue<number>;
-}) {
-  const driftX = useTransform(lookX, [-1, 1], [-4, 4]);
-  const driftY = useTransform(lookY, [-1, 1], [-3, 3]);
-
-  return (
-    <motion.div
-      className="intro-face"
-      style={{ rotateX: turnX, rotateY: turnY, transformPerspective: 760, transformStyle: "preserve-3d" }}
-    >
-      <motion.img
-        className="intro-face-photo"
-        src="/harshit_real_portrait.png"
-        alt="Harshit Mishra"
-        draggable={false}
-        style={{ x: driftX, y: driftY }}
-      />
-    </motion.div>
-  );
-}
-
 export function IntroHero() {
   const reduce = !!useReducedMotion();
   const [role, setRole] = useState(ROLES[0]);
@@ -201,8 +177,8 @@ export function IntroHero() {
     const ny = Math.max(-1, Math.min(1, ((event.clientY - rect.top) / Math.max(rect.height, 1) - 0.5) * 2));
     rotateY.set(nx * 3.2);
     rotateX.set(-ny * 2.2);
-    faceTurnY.set(nx * 16);
-    faceTurnX.set(-ny * 12);
+    faceTurnY.set(nx * 24);
+    faceTurnX.set(-ny * 18);
     lookX.set(nx);
     lookY.set(ny);
   };
@@ -274,7 +250,7 @@ export function IntroHero() {
           <div className="intro-ring intro-ring--one" />
           <div className="intro-ring intro-ring--two" />
           <div className="intro-core">
-            <IntroFace turnX={faceSpringX} turnY={faceSpringY} lookX={lookX} lookY={lookY} />
+            <Monkey3D turnX={faceSpringX} turnY={faceSpringY} lookX={lookX} lookY={lookY} reduce={reduce} />
           </div>
           <div className="intro-scan" />
           <div className="intro-orbit intro-orbit--a" />

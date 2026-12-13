@@ -302,34 +302,17 @@
   transform: rotate(6deg);
 }
 
-.intro-face {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  width: 136%;
-  height: 136%;
-  pointer-events: none;
-  will-change: transform;
-}
-
-.intro-face-photo {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  -webkit-user-drag: none;
-  user-select: none;
-  filter: drop-shadow(0 10px 0 rgba(5, 5, 5, 0.18)) saturate(1.04) contrast(1.03);
-}
-
-.intro-face::after {
-  content: "";
+.intro-monkey-canvas {
   position: absolute;
-  inset: 13% 16% 7%;
-  border-radius: 48%;
-  background: linear-gradient(145deg, rgba(255, 255, 255, 0.16), transparent 38%);
-  mix-blend-mode: soft-light;
+  top: 50%;
+  left: 50%;
+  z-index: 1;
+  display: block;
+  width: 196%;
+  height: 196%;
+  transform: translate(-50%, -50%);
   pointer-events: none;
+  filter: drop-shadow(0 12px 0 rgba(5, 5, 5, 0.14));
 }
 
 .intro-scan {
