@@ -308,8 +308,8 @@
   left: 50%;
   z-index: 1;
   display: block;
-  width: 196%;
-  height: 196%;
+  width: 180%;
+  height: 180%;
   transform: translate(-50%, -50%);
   pointer-events: none;
   filter: drop-shadow(0 12px 0 rgba(5, 5, 5, 0.14));
@@ -573,10 +573,10 @@
   }
 
   .intro-art {
-    top: 62%;
-    right: -140px;
+    top: 60%;
+    right: -92px;
     width: 360px;
-    opacity: 0.18;
+    opacity: 0.26;
   }
 
   .intro-scroll {
