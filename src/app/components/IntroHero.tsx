@@ -132,106 +132,21 @@ function IntroFace({ turnX, turnY, lookX, lookY }: {
   lookX: MotionValue<number>;
   lookY: MotionValue<number>;
 }) {
-  const eyeX = useTransform(lookX, [-1, 1], [-4.5, 4.5]);
-  const eyeY = useTransform(lookY, [-1, 1], [-3.5, 3.5]);
+  const driftX = useTransform(lookX, [-1, 1], [-4, 4]);
+  const driftY = useTransform(lookY, [-1, 1], [-3, 3]);
 
   return (
     <motion.div
       className="intro-face"
       style={{ rotateX: turnX, rotateY: turnY, transformPerspective: 760, transformStyle: "preserve-3d" }}
     >
-      <svg className="intro-face-svg" viewBox="0 0 240 260" role="img" aria-label="Animated monkey mascot portrait">
-        <defs>
-          <linearGradient id="intro-monkey-fur" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stopColor="#63493d" />
-            <stop offset="0.48" stopColor="#3a2922" />
-            <stop offset="1" stopColor="#17100d" />
-          </linearGradient>
-          <linearGradient id="intro-monkey-face" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#f6d7b8" />
-            <stop offset="0.54" stopColor="#e4b487" />
-            <stop offset="1" stopColor="#c98a60" />
-          </linearGradient>
-          <linearGradient id="intro-monkey-muzzle" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#ffe6cb" />
-            <stop offset="1" stopColor="#e6b78c" />
-          </linearGradient>
-          <linearGradient id="intro-monkey-eye" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#f6c261" />
-            <stop offset="1" stopColor="#a95e1c" />
-          </linearGradient>
-          <radialGradient id="intro-monkey-cheek">
-            <stop offset="0" stopColor="#ff8061" stopOpacity="0.42" />
-            <stop offset="1" stopColor="#ff8061" stopOpacity="0" />
-          </radialGradient>
-          <pattern id="intro-monkey-dots" width="9" height="9" patternUnits="userSpaceOnUse">
-            <circle cx="2" cy="2" r="1" fill="#050505" opacity="0.12" />
-          </pattern>
-        </defs>
-
-        <path d="M32 260c5-37 41-58 88-58s83 21 88 58Z" fill="#0c0912" stroke="#050505" strokeWidth="4" />
-        <path d="M60 252c10-16 31-25 60-25" fill="none" stroke="#2b2438" strokeWidth="4" strokeLinecap="round" />
-        <path d="M100 160v49c6 7 34 7 40 0v-49Z" fill="#3a2821" stroke="#050505" strokeWidth="3.5" />
-        <path d="M102 170c7 6 29 6 36 0v13c-9 6-27 6-36 0Z" fill="#1b1210" opacity="0.42" />
-        <path d="M93 202c10 12 19 18 27 18s17-6 27-18l9 14c-12 12-23 18-36 18s-24-6-36-18Z" fill="#ff1694" stroke="#050505" strokeWidth="3.5" />
-        <path d="M104 208c4 6 10 9 16 9s12-3 16-9" fill="none" stroke="#ffd0e3" strokeWidth="2.5" strokeLinecap="round" />
-        <path d="M120 224v36" fill="none" stroke="#2b2438" strokeWidth="3" />
-        <path d="M106 233c10 7 18 7 28 0" fill="none" stroke="#d4a84f" strokeWidth="2.5" strokeLinecap="round" opacity="0.9" />
-
-        <circle cx="56" cy="125" r="29" fill="url(#intro-monkey-fur)" stroke="#050505" strokeWidth="4" />
-        <circle cx="184" cy="125" r="29" fill="url(#intro-monkey-fur)" stroke="#050505" strokeWidth="4" />
-        <circle cx="56" cy="125" r="16" fill="url(#intro-monkey-face)" stroke="#050505" strokeWidth="3" />
-        <circle cx="184" cy="125" r="16" fill="url(#intro-monkey-face)" stroke="#050505" strokeWidth="3" />
-        <path d="M48 121c4-5 8-6 11-3M48 133c4 5 8 5 11 2M181 121c3-3 7-2 10 3M181 133c3 3 7 3 10-2" fill="none" stroke="#a96648" strokeWidth="2" strokeLinecap="round" opacity="0.7" />
-        <circle cx="184" cy="151" r="5" fill="none" stroke="#f4f1e8" strokeWidth="2.5" />
-        <circle cx="184" cy="145" r="2" fill="#f4f1e8" />
-
-        <path d="M68 94c0-48 23-77 52-77s52 29 52 77c0 37-11 66-28 84-9 10-18 14-24 14s-15-4-24-14c-17-18-28-47-28-84Z" fill="url(#intro-monkey-fur)" stroke="#050505" strokeWidth="4" />
-        <path d="M91 27c8-11 18-16 29-16 12 0 22 5 29 16-8-4-18-6-29-6s-21 2-29 6Z" fill="#241813" stroke="#050505" strokeWidth="2.5" />
-        <path d="M103 21c6-10 21-10 27 0-4-2-9-3-13-3s-10 1-14 3Z" fill="#7a5a49" opacity="0.8" />
-        <path d="M70 83c-8-8-13-18-13-29l14 8-4-17 13 9-1-15 13 11" fill="none" stroke="#241813" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M170 83c8-8 13-18 13-29l-14 8 4-17-13 9 1-15-13 11" fill="none" stroke="#241813" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-
-        <path d="M120 34c-20 0-36 12-42 29-10 28-7 60 11 81 8 10 20 16 31 16s23-6 31-16c18-21 21-53 11-81-6-17-22-29-42-29Z" fill="url(#intro-monkey-face)" stroke="#050505" strokeWidth="3" />
-        <path d="M124 34c17 1 31 12 36 28 9 28 6 59-11 79-8 10-19 16-29 17 8-4 15-10 21-18 15-21 17-52 8-78-4-12-14-22-25-28Z" fill="#a96648" opacity="0.16" />
-        <ellipse cx="101" cy="73" rx="23" ry="12" fill="#ffe9d3" opacity="0.38" />
-        <path d="M84 113c-5 20 2 38 12 49" fill="none" stroke="#ffe9d3" strokeWidth="4" strokeLinecap="round" opacity="0.27" />
-        <path d="M79 125c-6 6-9 15-8 24 1 7 4 13 8 18M161 125c6 6 9 15 8 24-1 7-4 13-8 18" fill="none" stroke="#241813" strokeWidth="5" strokeLinecap="round" />
-
-        <path d="M79 103c9-8 22-8 31 0" fill="none" stroke="#241813" strokeWidth="6" strokeLinecap="round" />
-        <path d="M130 103c9-8 22-8 31 0" fill="none" stroke="#241813" strokeWidth="6" strokeLinecap="round" />
-        <path d="M84 100c7-5 17-5 24 0M132 100c7-5 17-5 24 0" fill="none" stroke="#7a5a49" strokeWidth="2" strokeLinecap="round" opacity="0.6" />
-
-        <path d="M82 121c6-12 22-15 31-5 4 4 3 11-2 15-9 7-23 3-29-6-1-2-1-4 0-4Z" fill="#fff9ef" stroke="#15100e" strokeWidth="3" />
-        <path d="M127 116c8-10 24-7 31 5 1 2 1 5 0 7-6 10-20 13-29 5-4-4-5-11-2-17Z" fill="#fff9ef" stroke="#15100e" strokeWidth="3" />
-        <path d="M82 119c8-9 21-10 29-2M128 116c8-6 21-5 28 3" fill="none" stroke="#15100e" strokeWidth="3.5" strokeLinecap="round" />
-        <path d="M86 139c7 3 15 3 21-1M134 138c6 4 14 4 21 1" fill="none" stroke="#a96648" strokeWidth="2" strokeLinecap="round" opacity="0.5" />
-
-        <motion.g style={{ x: eyeX, y: eyeY }}>
-          <circle cx="101" cy="124" r="7.6" fill="url(#intro-monkey-eye)" />
-          <circle cx="101" cy="124" r="3.9" fill="#0b0708" />
-          <circle cx="103.4" cy="121.2" r="2.4" fill="#fff9ef" />
-          <circle cx="140" cy="124" r="7.4" fill="url(#intro-monkey-eye)" />
-          <circle cx="140" cy="124" r="3.8" fill="#0b0708" />
-          <circle cx="142.2" cy="121.4" r="2.2" fill="#fff9ef" />
-        </motion.g>
-
-        <path d="M82 135c0-20 17-35 38-35s38 15 38 35c0 24-17 41-38 41s-38-17-38-41Z" fill="url(#intro-monkey-muzzle)" stroke="#a96648" strokeWidth="2.5" opacity="0.98" />
-        <path d="M103 140c5-4 29-4 34 0 3 3 2 8-2 10-6 3-24 3-30 0-4-2-5-7-2-10Z" fill="#a96648" stroke="#4a281b" strokeWidth="2.5" />
-        <ellipse cx="112" cy="144" rx="2.6" ry="1.7" fill="#4a281b" />
-        <ellipse cx="128" cy="144" rx="2.6" ry="1.7" fill="#4a281b" />
-        <path d="M120 150v8" fill="none" stroke="#8c5138" strokeWidth="2.5" strokeLinecap="round" />
-        <path d="M97 159c7 8 16 12 23 12s16-4 23-12" fill="none" stroke="#5c2f1f" strokeWidth="3.5" strokeLinecap="round" />
-        <path d="M111 172c5 2 13 2 18 0" fill="none" stroke="#ffd9bc" strokeWidth="2.5" strokeLinecap="round" opacity="0.8" />
-        <path d="M96 156c-3 1-5 3-6 6M144 156c3 1 5 3 6 6" fill="none" stroke="#5c2f1f" strokeWidth="2.5" strokeLinecap="round" />
-        <ellipse cx="88" cy="147" rx="14" ry="8" fill="url(#intro-monkey-cheek)" />
-        <ellipse cx="152" cy="147" rx="14" ry="8" fill="url(#intro-monkey-cheek)" />
-
-        <path d="M167 97c8 24 5 51-9 70-7 9-16 16-25 20" fill="none" stroke="#38b6ff" strokeWidth="5" strokeLinecap="round" opacity="0.26" />
-        <path d="M73 100c-6 22-3 46 9 64" fill="none" stroke="#ff1694" strokeWidth="4" strokeLinecap="round" opacity="0.16" />
-        <path d="M94 57c8-7 18-10 28-9M146 57c-6-4-12-6-19-7" fill="none" stroke="#7a5a49" strokeWidth="2.5" strokeLinecap="round" opacity="0.35" />
-        <path d="M74 108c0 0 46-18 92 0 0 0 8 38-46 59-54-21-46-59-46-59Z" fill="url(#intro-monkey-dots)" opacity="0.16" />
-      </svg>
+      <motion.img
+        className="intro-face-photo"
+        src="/harshit_real_portrait.png"
+        alt="Harshit Mishra"
+        draggable={false}
+        style={{ x: driftX, y: driftY }}
+      />
     </motion.div>
   );
 }
