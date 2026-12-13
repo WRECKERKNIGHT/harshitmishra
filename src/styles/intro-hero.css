@@ -276,26 +276,63 @@
 
 .intro-core {
   position: absolute;
-  inset: 36%;
+  inset: 34%;
+  z-index: 3;
   display: grid;
   place-items: center;
   border: 4px solid var(--intro-ink);
-  border-radius: 28%;
-  background: var(--intro-pink);
+  border-radius: 30%;
+  background: var(--intro-paper);
   box-shadow: 9px 9px 0 var(--intro-ink);
-  transform: rotate(-8deg);
+  transform: rotate(-5deg);
   animation: intro-core-float 4.6s ease-in-out infinite;
 }
 
-.intro-core span {
-  font-family: var(--font-display, "Bangers", cursive);
-  font-size: clamp(2.5rem, 6vw, 4.5rem);
-  color: #fff;
-  -webkit-text-stroke: 1.5px var(--intro-ink);
+.intro-core::before {
+  content: "";
+  position: absolute;
+  inset: -11%;
+  z-index: -1;
+  border: 3px solid var(--intro-ink);
+  border-radius: 34%;
+  background-color: var(--intro-yellow);
+  background-image: radial-gradient(var(--intro-ink) 1.2px, transparent 1.3px);
+  background-size: 10px 10px;
+  box-shadow: 6px 6px 0 var(--intro-ink);
+  transform: rotate(6deg);
+}
+
+.intro-face {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 124%;
+  height: 124%;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.intro-face-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 9px 0 rgba(5, 5, 5, 0.16));
+}
+
+.intro-face::after {
+  content: "";
+  position: absolute;
+  inset: 13% 17% 9%;
+  border-radius: 46%;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.28), transparent 42%);
+  mix-blend-mode: soft-light;
+  pointer-events: none;
 }
 
 .intro-scan {
   position: absolute;
+  z-index: 2;
   inset: 12%;
   border-radius: 50%;
   background: linear-gradient(to bottom, transparent 47%, color-mix(in srgb, var(--intro-blue), transparent 55%) 50%, transparent 53%);
