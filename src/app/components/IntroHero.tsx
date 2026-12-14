@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, useMotionValue, useReducedMotion, useSpring } from "motion/react";
-import { Monkey3D } from "./Monkey3D";
+import { Robot3D } from "./Robot3D";
 
 const WORDS = ["HARSHIT", "MISHRA!"];
 const ROLES = ["AI SYSTEMS BUILDER", "FULL-STACK DEV", "AUTOMATION ENGINEER", "PRODUCT DESIGNER"];
@@ -250,7 +250,7 @@ export function IntroHero() {
           <div className="intro-ring intro-ring--one" />
           <div className="intro-ring intro-ring--two" />
           <div className="intro-core">
-            <Monkey3D turnX={faceSpringX} turnY={faceSpringY} lookX={lookX} lookY={lookY} reduce={reduce} />
+            <Robot3D turnX={faceSpringX} turnY={faceSpringY} lookX={lookX} lookY={lookY} reduce={reduce} />
           </div>
           <div className="intro-scan" />
           <div className="intro-orbit intro-orbit--a" />

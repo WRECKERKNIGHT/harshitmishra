@@ -302,14 +302,14 @@
   transform: rotate(6deg);
 }
 
-.intro-monkey-canvas {
+.intro-mascot-canvas {
   position: absolute;
   top: 50%;
   left: 50%;
   z-index: 1;
   display: block;
-  width: 180%;
-  height: 180%;
+  width: 188%;
+  height: 188%;
   transform: translate(-50%, -50%);
   pointer-events: none;
   filter: drop-shadow(0 12px 0 rgba(5, 5, 5, 0.14));
